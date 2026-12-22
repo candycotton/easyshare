@@ -1,0 +1,85 @@
+{
+ "id": "sample-reel-r-rain-mercy",
+ "created_at": "2026-12-22T14:35:52Z",
+ "kind": "reel",
+ "content_id": "r-rain-mercy",
+ "content_type": "reflection",
+ "themes": [
+  "rain",
+  "mercy",
+  "hope"
+ ],
+ "background_id": "vid-natu-rain-005",
+ "file": "almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-r-rain-mercy/reel.mp4",
+ "url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-r-rain-mercy/reel.mp4",
+ "cover_url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-r-rain-mercy/cover.jpg",
+ "caption": "تَأَمُّلٌ\nكَمَا يُحْيِي اللَّهُ الْأَرْضَ بَعْدَ مَوْتِهَا، يُحْيِي الْقُلُوبَ بِذِكْرِهِ\n\nAs Allah revives the earth after its death, He revives hearts through His remembrance.\n\n#تأمل #خواطر #reflection #المطر #رحمة #أمل #alif_laam_mim_ra #ذكر_الله #إسلام #islamicreminders",
+ "is_ai_generated": false,
+ "verification": {
+  "status": "needs_review",
+  "method": null,
+  "reason": "own words: needs owner approval of the wording",
+  "match": null,
+  "source_label": null
+ },
+ "render": {
+  "font_px": 78,
+  "lines": 5,
+  "box": [
+   85,
+   548,
+   995,
+   1212
+  ],
+  "text_colour": "ink",
+  "line_boxes": [
+   [
+    507,
+    621,
+    572,
+    662
+   ],
+   [
+    230,
+    712,
+    849,
+    833
+   ],
+   [
+    224,
+    856,
+    855,
+    978
+   ],
+   [
+    299,
+    1031,
+    780,
+    1067
+   ],
+   [
+    281,
+    1074,
+    798,
+    1109
+   ]
+  ],
+  "scrim_alpha": 0.55,
+  "contrast": 4.61,
+  "kind": "reel",
+  "width": 1080,
+  "height": 1920,
+  "seconds": 8,
+  "loop_seconds": 4.0
+ },
+ "validation": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "content not verified: needs_review (own words: needs owner approval of the wording)",
+   "placeholder background: not for publishing"
+  ]
+ },
+ "status": "pending_approval",
+ "publish": null
+}

@@ -1,0 +1,72 @@
+{
+ "id": "sample-reel-q-raad-28",
+ "created_at": "2026-12-22T14:34:28Z",
+ "kind": "reel",
+ "content_id": "q-raad-28",
+ "content_type": "quran",
+ "themes": [
+  "dhikr",
+  "tranquility",
+  "heart"
+ ],
+ "background_id": "vid-arch-mosque_corridor-001",
+ "file": "almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-q-raad-28/reel.mp4",
+ "url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-q-raad-28/reel.mp4",
+ "cover_url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-q-raad-28/cover.jpg",
+ "caption": "﴿ آيَةٌ وَتَدَبُّرٌ ﴾\n﴿أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ﴾\n\nSurely in the remembrance of Allah do hearts find rest.\n\nسورة الرعد ٢٨\n\n#قرآن #آية #تدبر #quran #quranverses #ذكر #القلب #alif_laam_mim_ra #ذكر_الله #إسلام #islamicreminders",
+ "is_ai_generated": false,
+ "verification": {
+  "status": "auto_verified",
+  "method": "quran_corpus",
+  "reason": null,
+  "match": null,
+  "source_label": "سورة الرعد ٢٨"
+ },
+ "render": {
+  "font_px": 78,
+  "lines": 3,
+  "box": [
+   85,
+   190,
+   995,
+   620
+  ],
+  "text_colour": "ink",
+  "line_boxes": [
+   [
+    149,
+    271,
+    930,
+    392
+   ],
+   [
+    222,
+    446,
+    857,
+    482
+   ],
+   [
+    468,
+    517,
+    611,
+    548
+   ]
+  ],
+  "scrim_alpha": 0.15,
+  "contrast": 4.65,
+  "kind": "reel",
+  "width": 1080,
+  "height": 1920,
+  "seconds": 8,
+  "loop_seconds": 4.0
+ },
+ "validation": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "placeholder background: not for publishing"
+  ]
+ },
+ "status": "pending_approval",
+ "publish": null
+}

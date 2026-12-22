@@ -1,0 +1,112 @@
+{
+ "id": "sample-reel-e-subhan-100",
+ "created_at": "2026-12-22T14:35:38Z",
+ "kind": "reel",
+ "content_id": "e-subhan-100",
+ "content_type": "educational",
+ "themes": [
+  "tasbih",
+  "morning",
+  "evening"
+ ],
+ "background_id": "vid-abst-linen-004",
+ "file": "almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-e-subhan-100/reel.mp4",
+ "url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-e-subhan-100/reel.mp4",
+ "cover_url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-e-subhan-100/cover.jpg",
+ "caption": "ذِكْرٌ لَا يَأْتِي أَحَدٌ بِأَفْضَلَ مِنْهُ\nمَنْ قَالَ حِينَ يُصْبِحُ وَحِينَ يُمْسِي: سُبْحَانَ اللَّهِ وَبِحَمْدِهِ مِائَةَ مَرَّةٍ، لَمْ يَأْتِ أَحَدٌ يَوْمَ الْقِيَامَةِ بِأَفْضَلَ مِمَّا جَاءَ بِهِ، إِلَّا أَحَدٌ قَالَ مِثْلَ مَا قَالَ أَوْ زَادَ عَلَيْهِ\n\nWhoever says SubḥānAllāhi wa biḥamdih a hundred times morning and evening, no one will bring anything better on the Day of Resurrection, except one who said the same or more.\n\nرواه مسلم ٢٦٩٢\n\n#فوائد #تعلم_دينك #islamicknowledge #سبحان_الله #أذكار_الصباح #أذكار_المساء #alif_laam_mim_ra #ذكر_الله #إسلام #islamicreminders",
+ "is_ai_generated": false,
+ "verification": {
+  "status": "auto_verified",
+  "method": "hadith_corpus",
+  "reason": null,
+  "match": {
+   "ratio": 1.0,
+   "dataset_number": 6843,
+   "cited_number_matches": false
+  },
+  "source_label": "رواه مسلم ٢٦٩٢"
+ },
+ "render": {
+  "font_px": 66,
+  "lines": 9,
+  "box": [
+   91,
+   443,
+   989,
+   1317
+  ],
+  "text_colour": "ink",
+  "line_boxes": [
+   [
+    412,
+    505,
+    667,
+    539
+   ],
+   [
+    188,
+    581,
+    891,
+    683
+   ],
+   [
+    139,
+    703,
+    940,
+    805
+   ],
+   [
+    166,
+    825,
+    913,
+    928
+   ],
+   [
+    152,
+    947,
+    927,
+    1050
+   ],
+   [
+    251,
+    1095,
+    828,
+    1125
+   ],
+   [
+    235,
+    1131,
+    844,
+    1161
+   ],
+   [
+    248,
+    1167,
+    831,
+    1196
+   ],
+   [
+    464,
+    1227,
+    615,
+    1255
+   ]
+  ],
+  "scrim_alpha": 0.15,
+  "contrast": 4.59,
+  "kind": "reel",
+  "width": 1080,
+  "height": 1920,
+  "seconds": 18,
+  "loop_seconds": 4.0
+ },
+ "validation": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "placeholder background: not for publishing"
+  ]
+ },
+ "status": "pending_approval",
+ "publish": null
+}

@@ -1,0 +1,92 @@
+{
+ "id": "20261222-143655-h-dhikr-alive",
+ "created_at": "2026-12-22T14:36:56Z",
+ "kind": "image",
+ "content_id": "h-dhikr-alive",
+ "content_type": "hadith",
+ "themes": [
+  "dhikr",
+  "life",
+  "light"
+ ],
+ "background_id": "img-arch-mosque_corridor-002",
+ "file": "almeemra/studio-out/dry-run/20261222-143651/posts/20261222-143655-h-dhikr-alive/post.jpg",
+ "url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143651/posts/20261222-143655-h-dhikr-alive/post.jpg",
+ "cover_url": null,
+ "caption": "قَالَ رَسُولُ اللَّهِ ﷺ\nمَثَلُ الَّذِي يَذْكُرُ رَبَّهُ وَالَّذِي لَا يَذْكُرُ مَثَلُ الْحَيِّ وَالْمَيِّتِ\n\nThe one who remembers his Lord and the one who does not are like the living and the dead.\n\nرواه البخاري ٦٤٠٧\n\n#حديث #السنة_النبوية #hadith #sunnah #ذكر #alif_laam_mim_ra #ذكر_الله #إسلام #islamicreminders",
+ "is_ai_generated": false,
+ "verification": {
+  "status": "auto_verified",
+  "method": "hadith_corpus",
+  "reason": null,
+  "match": {
+   "ratio": 1.0,
+   "dataset_number": 6407,
+   "cited_number_matches": true
+  },
+  "source_label": "رواه البخاري ٦٤٠٧"
+ },
+ "render": {
+  "font_px": 78,
+  "lines": 6,
+  "box": [
+   75,
+   315,
+   1005,
+   1015
+  ],
+  "text_colour": "ink",
+  "line_boxes": [
+   [
+    439,
+    388,
+    640,
+    429
+   ],
+   [
+    209,
+    479,
+    870,
+    600
+   ],
+   [
+    223,
+    623,
+    856,
+    745
+   ],
+   [
+    277,
+    798,
+    802,
+    834
+   ],
+   [
+    277,
+    841,
+    802,
+    876
+   ],
+   [
+    444,
+    911,
+    635,
+    942
+   ]
+  ],
+  "scrim_alpha": 0.6,
+  "contrast": 4.67,
+  "kind": "image",
+  "width": 1080,
+  "height": 1350
+ },
+ "validation": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "placeholder background: not for publishing"
+  ]
+ },
+ "status": "pending_approval",
+ "publish": null
+}

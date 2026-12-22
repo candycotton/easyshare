@@ -1,0 +1,82 @@
+{
+ "id": "20261222-143652-q-sharh-5-6",
+ "created_at": "2026-12-22T14:36:53Z",
+ "kind": "image",
+ "content_id": "q-sharh-5-6",
+ "content_type": "quran",
+ "themes": [
+  "hope",
+  "patience",
+  "ease"
+ ],
+ "background_id": "img-abst-light_rays-001",
+ "file": "almeemra/studio-out/dry-run/20261222-143651/posts/20261222-143652-q-sharh-5-6/post.jpg",
+ "url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143651/posts/20261222-143652-q-sharh-5-6/post.jpg",
+ "cover_url": null,
+ "caption": "﴿ آيَةٌ وَتَدَبُّرٌ ﴾\n﴿فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝٥ إِنَّ مَعَ الْعُسْرِ يُسْرًا ۝٦﴾\n\nSo surely with hardship comes ease. Surely with that hardship comes ease.\n\nسورة الشرح ٥–٦\n\n#قرآن #آية #تدبر #quran #quranverses #أمل #صبر #alif_laam_mim_ra #ذكر_الله #إسلام #islamicreminders",
+ "is_ai_generated": false,
+ "verification": {
+  "status": "auto_verified",
+  "method": "quran_corpus",
+  "reason": null,
+  "match": null,
+  "source_label": "سورة الشرح ٥–٦"
+ },
+ "render": {
+  "font_px": 78,
+  "lines": 5,
+  "box": [
+   75,
+   653,
+   1005,
+   1270
+  ],
+  "text_colour": "ink",
+  "line_boxes": [
+   [
+    217,
+    734,
+    862,
+    855
+   ],
+   [
+    229,
+    878,
+    850,
+    1000
+   ],
+   [
+    333,
+    1053,
+    746,
+    1089
+   ],
+   [
+    320,
+    1096,
+    759,
+    1131
+   ],
+   [
+    456,
+    1166,
+    623,
+    1197
+   ]
+  ],
+  "scrim_alpha": 0.45,
+  "contrast": 4.72,
+  "kind": "image",
+  "width": 1080,
+  "height": 1350
+ },
+ "validation": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "placeholder background: not for publishing"
+  ]
+ },
+ "status": "pending_approval",
+ "publish": null
+}

@@ -1,0 +1,99 @@
+{
+ "id": "sample-reel-h-hearts-deeds",
+ "created_at": "2026-12-22T14:34:46Z",
+ "kind": "reel",
+ "content_id": "h-hearts-deeds",
+ "content_type": "hadith",
+ "themes": [
+  "heart",
+  "sincerity"
+ ],
+ "background_id": "vid-abst-reflections-002",
+ "file": "almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-h-hearts-deeds/reel.mp4",
+ "url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-h-hearts-deeds/reel.mp4",
+ "cover_url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-h-hearts-deeds/cover.jpg",
+ "caption": "قَالَ رَسُولُ اللَّهِ ﷺ\nإِنَّ اللَّهَ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ\n\nAllah does not look at your forms or your wealth, but He looks at your hearts and your deeds.\n\nرواه مسلم ٢٥٦٤\n\n#حديث #السنة_النبوية #hadith #sunnah #القلب #alif_laam_mim_ra #ذكر_الله #إسلام #islamicreminders",
+ "is_ai_generated": false,
+ "verification": {
+  "status": "auto_verified",
+  "method": "hadith_corpus",
+  "reason": null,
+  "match": {
+   "ratio": 1.0,
+   "dataset_number": 6543,
+   "cited_number_matches": false
+  },
+  "source_label": "رواه مسلم ٢٥٦٤"
+ },
+ "render": {
+  "font_px": 78,
+  "lines": 7,
+  "box": [
+   85,
+   726,
+   995,
+   1570
+  ],
+  "text_colour": "ivory",
+  "line_boxes": [
+   [
+    439,
+    799,
+    640,
+    840
+   ],
+   [
+    306,
+    890,
+    773,
+    1011
+   ],
+   [
+    209,
+    1034,
+    870,
+    1156
+   ],
+   [
+    215,
+    1179,
+    864,
+    1300
+   ],
+   [
+    252,
+    1354,
+    827,
+    1389
+   ],
+   [
+    285,
+    1396,
+    794,
+    1432
+   ],
+   [
+    459,
+    1467,
+    620,
+    1497
+   ]
+  ],
+  "scrim_alpha": 0.3,
+  "contrast": 4.57,
+  "kind": "reel",
+  "width": 1080,
+  "height": 1920,
+  "seconds": 9,
+  "loop_seconds": 4.0
+ },
+ "validation": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "placeholder background: not for publishing"
+  ]
+ },
+ "status": "pending_approval",
+ "publish": null
+}

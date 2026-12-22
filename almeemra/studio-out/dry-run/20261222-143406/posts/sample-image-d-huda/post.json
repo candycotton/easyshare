@@ -1,0 +1,79 @@
+{
+ "id": "sample-image-d-huda",
+ "created_at": "2026-12-22T14:34:10Z",
+ "kind": "image",
+ "content_id": "d-huda",
+ "content_type": "dua",
+ "themes": [
+  "guidance",
+  "contentment"
+ ],
+ "background_id": "img-abst-light_rays-003",
+ "file": "almeemra/studio-out/dry-run/20261222-143406/posts/sample-image-d-huda/post.jpg",
+ "url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-image-d-huda/post.jpg",
+ "cover_url": null,
+ "caption": "دُعَاءٌ 🤲\nاللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى، وَالْعَفَافَ وَالْغِنَى\n\nO Allah, I ask You for guidance, piety, chastity and self-sufficiency.\n\nرواه مسلم ٢٧٢١\n\n#دعاء #ادعية #dua #duaa #هداية #alif_laam_mim_ra #ذكر_الله #إسلام #islamicreminders",
+ "is_ai_generated": false,
+ "verification": {
+  "status": "auto_verified",
+  "method": "hadith_corpus",
+  "reason": null,
+  "match": {
+   "ratio": 1.0,
+   "dataset_number": 6904,
+   "cited_number_matches": false
+  },
+  "source_label": "رواه مسلم ٢٧٢١"
+ },
+ "render": {
+  "font_px": 78,
+  "lines": 4,
+  "box": [
+   75,
+   695,
+   1005,
+   1270
+  ],
+  "text_colour": "ink",
+  "line_boxes": [
+   [
+    247,
+    776,
+    832,
+    897
+   ],
+   [
+    240,
+    920,
+    839,
+    1042
+   ],
+   [
+    152,
+    1095,
+    927,
+    1131
+   ],
+   [
+    459,
+    1166,
+    620,
+    1197
+   ]
+  ],
+  "scrim_alpha": 0.45,
+  "contrast": 4.72,
+  "kind": "image",
+  "width": 1080,
+  "height": 1350
+ },
+ "validation": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "placeholder background: not for publishing"
+  ]
+ },
+ "status": "pending_approval",
+ "publish": null
+}

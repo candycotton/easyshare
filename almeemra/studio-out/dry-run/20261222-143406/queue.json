@@ -1,0 +1,936 @@
+{
+ "items": [
+  {
+   "id": "sample-image-q-sharh-5-6",
+   "created_at": "2026-12-22T14:34:07Z",
+   "kind": "image",
+   "content_id": "q-sharh-5-6",
+   "content_type": "quran",
+   "themes": [
+    "hope",
+    "patience",
+    "ease"
+   ],
+   "background_id": "img-abst-light_rays-001",
+   "file": "almeemra/studio-out/dry-run/20261222-143406/posts/sample-image-q-sharh-5-6/post.jpg",
+   "url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-image-q-sharh-5-6/post.jpg",
+   "cover_url": null,
+   "caption": "﴿ آيَةٌ وَتَدَبُّرٌ ﴾\n﴿فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝٥ إِنَّ مَعَ الْعُسْرِ يُسْرًا ۝٦﴾\n\nSo surely with hardship comes ease. Surely with that hardship comes ease.\n\nسورة الشرح ٥–٦\n\n#قرآن #آية #تدبر #quran #quranverses #أمل #صبر #alif_laam_mim_ra #ذكر_الله #إسلام #islamicreminders",
+   "is_ai_generated": false,
+   "verification": {
+    "status": "auto_verified",
+    "method": "quran_corpus",
+    "reason": null,
+    "match": null,
+    "source_label": "سورة الشرح ٥–٦"
+   },
+   "render": {
+    "font_px": 78,
+    "lines": 5,
+    "box": [
+     75,
+     653,
+     1005,
+     1270
+    ],
+    "text_colour": "ink",
+    "line_boxes": [
+     [
+      217,
+      734,
+      862,
+      855
+     ],
+     [
+      229,
+      878,
+      850,
+      1000
+     ],
+     [
+      333,
+      1053,
+      746,
+      1089
+     ],
+     [
+      320,
+      1096,
+      759,
+      1131
+     ],
+     [
+      456,
+      1166,
+      623,
+      1197
+     ]
+    ],
+    "scrim_alpha": 0.45,
+    "contrast": 4.72,
+    "kind": "image",
+    "width": 1080,
+    "height": 1350
+   },
+   "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+     "placeholder background: not for publishing"
+    ]
+   },
+   "status": "pending_approval",
+   "publish": null
+  },
+  {
+   "id": "sample-image-h-dhikr-alive",
+   "created_at": "2026-12-22T14:34:09Z",
+   "kind": "image",
+   "content_id": "h-dhikr-alive",
+   "content_type": "hadith",
+   "themes": [
+    "dhikr",
+    "life",
+    "light"
+   ],
+   "background_id": "img-arch-mosque_corridor-002",
+   "file": "almeemra/studio-out/dry-run/20261222-143406/posts/sample-image-h-dhikr-alive/post.jpg",
+   "url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-image-h-dhikr-alive/post.jpg",
+   "cover_url": null,
+   "caption": "قَالَ رَسُولُ اللَّهِ ﷺ\nمَثَلُ الَّذِي يَذْكُرُ رَبَّهُ وَالَّذِي لَا يَذْكُرُ مَثَلُ الْحَيِّ وَالْمَيِّتِ\n\nThe one who remembers his Lord and the one who does not are like the living and the dead.\n\nرواه البخاري ٦٤٠٧\n\n#حديث #السنة_النبوية #hadith #sunnah #ذكر #alif_laam_mim_ra #ذكر_الله #إسلام #islamicreminders",
+   "is_ai_generated": false,
+   "verification": {
+    "status": "auto_verified",
+    "method": "hadith_corpus",
+    "reason": null,
+    "match": {
+     "ratio": 1.0,
+     "dataset_number": 6407,
+     "cited_number_matches": true
+    },
+    "source_label": "رواه البخاري ٦٤٠٧"
+   },
+   "render": {
+    "font_px": 78,
+    "lines": 6,
+    "box": [
+     75,
+     315,
+     1005,
+     1015
+    ],
+    "text_colour": "ink",
+    "line_boxes": [
+     [
+      439,
+      388,
+      640,
+      429
+     ],
+     [
+      209,
+      479,
+      870,
+      600
+     ],
+     [
+      223,
+      623,
+      856,
+      745
+     ],
+     [
+      277,
+      798,
+      802,
+      834
+     ],
+     [
+      277,
+      841,
+      802,
+      876
+     ],
+     [
+      444,
+      911,
+      635,
+      942
+     ]
+    ],
+    "scrim_alpha": 0.6,
+    "contrast": 4.67,
+    "kind": "image",
+    "width": 1080,
+    "height": 1350
+   },
+   "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+     "placeholder background: not for publishing"
+    ]
+   },
+   "status": "pending_approval",
+   "publish": null
+  },
+  {
+   "id": "sample-image-d-huda",
+   "created_at": "2026-12-22T14:34:10Z",
+   "kind": "image",
+   "content_id": "d-huda",
+   "content_type": "dua",
+   "themes": [
+    "guidance",
+    "contentment"
+   ],
+   "background_id": "img-abst-light_rays-003",
+   "file": "almeemra/studio-out/dry-run/20261222-143406/posts/sample-image-d-huda/post.jpg",
+   "url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-image-d-huda/post.jpg",
+   "cover_url": null,
+   "caption": "دُعَاءٌ 🤲\nاللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى، وَالْعَفَافَ وَالْغِنَى\n\nO Allah, I ask You for guidance, piety, chastity and self-sufficiency.\n\nرواه مسلم ٢٧٢١\n\n#دعاء #ادعية #dua #duaa #هداية #alif_laam_mim_ra #ذكر_الله #إسلام #islamicreminders",
+   "is_ai_generated": false,
+   "verification": {
+    "status": "auto_verified",
+    "method": "hadith_corpus",
+    "reason": null,
+    "match": {
+     "ratio": 1.0,
+     "dataset_number": 6904,
+     "cited_number_matches": false
+    },
+    "source_label": "رواه مسلم ٢٧٢١"
+   },
+   "render": {
+    "font_px": 78,
+    "lines": 4,
+    "box": [
+     75,
+     695,
+     1005,
+     1270
+    ],
+    "text_colour": "ink",
+    "line_boxes": [
+     [
+      247,
+      776,
+      832,
+      897
+     ],
+     [
+      240,
+      920,
+      839,
+      1042
+     ],
+     [
+      152,
+      1095,
+      927,
+      1131
+     ],
+     [
+      459,
+      1166,
+      620,
+      1197
+     ]
+    ],
+    "scrim_alpha": 0.45,
+    "contrast": 4.72,
+    "kind": "image",
+    "width": 1080,
+    "height": 1350
+   },
+   "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+     "placeholder background: not for publishing"
+    ]
+   },
+   "status": "pending_approval",
+   "publish": null
+  },
+  {
+   "id": "sample-image-e-sayyid-istighfar",
+   "created_at": "2026-12-22T14:34:12Z",
+   "kind": "image",
+   "content_id": "e-sayyid-istighfar",
+   "content_type": "educational",
+   "themes": [
+    "forgiveness",
+    "morning",
+    "evening"
+   ],
+   "background_id": "img-natu-water-004",
+   "file": "almeemra/studio-out/dry-run/20261222-143406/posts/sample-image-e-sayyid-istighfar/post.jpg",
+   "url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-image-e-sayyid-istighfar/post.jpg",
+   "cover_url": null,
+   "caption": "سَيِّدُ الِاسْتِغْفَارِ\nاللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ\nمَنْ قَالَهَا مِنَ النَّهَارِ مُوقِنًا بِهَا، فَمَاتَ مِنْ يَوْمِهِ قَبْلَ أَنْ يُمْسِيَ، فَهُوَ مِنْ أَهْلِ الْجَنَّةِ\n\nThe master supplication for forgiveness: whoever says it with certainty and dies that day or night is among the people of Paradise.\n\nرواه البخاري ٦٣٠٦\n\n#فوائد #تعلم_دينك #islamicknowledge #استغفار #أذكار_الصباح #أذكار_المساء #alif_laam_mim_ra #ذكر_الله #إسلام #islamicreminders",
+   "is_ai_generated": false,
+   "verification": {
+    "status": "auto_verified",
+    "method": "hadith_corpus",
+    "reason": null,
+    "match": {
+     "ratio": 1.0,
+     "dataset_number": 6306,
+     "cited_number_matches": true
+    },
+    "source_label": "رواه البخاري ٦٣٠٦"
+   },
+   "render": {
+    "font_px": 50,
+    "lines": 9,
+    "box": [
+     88,
+     508,
+     992,
+     1245
+    ],
+    "text_colour": "ivory",
+    "line_boxes": [
+     [
+      473,
+      556,
+      606,
+      588
+     ],
+     [
+      132,
+      621,
+      947,
+      699
+     ],
+     [
+      161,
+      713,
+      918,
+      791
+     ],
+     [
+      162,
+      806,
+      917,
+      884
+     ],
+     [
+      168,
+      898,
+      911,
+      976
+     ],
+     [
+      191,
+      1013,
+      888,
+      1055
+     ],
+     [
+      255,
+      1082,
+      824,
+      1110
+     ],
+     [
+      219,
+      1116,
+      860,
+      1145
+     ],
+     [
+      451,
+      1169,
+      628,
+      1197
+     ]
+    ],
+    "scrim_alpha": 0.4,
+    "contrast": 4.59,
+    "kind": "image",
+    "width": 1080,
+    "height": 1350
+   },
+   "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+     "placeholder background: not for publishing"
+    ]
+   },
+   "status": "pending_approval",
+   "publish": null
+  },
+  {
+   "id": "sample-image-r-delay-not-lost",
+   "created_at": "2026-12-22T14:34:13Z",
+   "kind": "image",
+   "content_id": "r-delay-not-lost",
+   "content_type": "reflection",
+   "themes": [
+    "patience",
+    "trust",
+    "hope"
+   ],
+   "background_id": "img-natu-desert-005",
+   "file": "almeemra/studio-out/dry-run/20261222-143406/posts/sample-image-r-delay-not-lost/post.jpg",
+   "url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-image-r-delay-not-lost/post.jpg",
+   "cover_url": null,
+   "caption": "تَأَمُّلٌ\nلَيْسَ كُلُّ مَا تَأَخَّرَ عَنْكَ ضَاعَ؛ فَرُبَّ تَأْخِيرٍ هُوَ عَيْنُ اللُّطْفِ\n﴿وَعَسَىٰ أَنْ تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَكُمْ﴾\n\nNot everything delayed is lost; a delay may be kindness itself.\n\nسورة البقرة ٢١٦\n\n#تأمل #خواطر #reflection #صبر #توكل #أمل #alif_laam_mim_ra #ذكر_الله #إسلام #islamicreminders",
+   "is_ai_generated": false,
+   "verification": {
+    "status": "needs_review",
+    "method": null,
+    "reason": "own words: needs owner approval of the wording",
+    "match": null,
+    "source_label": null
+   },
+   "render": {
+    "font_px": 78,
+    "lines": 6,
+    "box": [
+     75,
+     60,
+     1005,
+     824
+    ],
+    "text_colour": "ink",
+    "line_boxes": [
+     [
+      507,
+      133,
+      572,
+      174
+     ],
+     [
+      158,
+      224,
+      921,
+      345
+     ],
+     [
+      199,
+      368,
+      880,
+      490
+     ],
+     [
+      265,
+      546,
+      814,
+      610
+     ],
+     [
+      185,
+      650,
+      894,
+      686
+     ],
+     [
+      459,
+      721,
+      620,
+      751
+     ]
+    ],
+    "scrim_alpha": 0.25,
+    "contrast": 4.53,
+    "kind": "image",
+    "width": 1080,
+    "height": 1350
+   },
+   "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+     "content not verified: needs_review (own words: needs owner approval of the wording)",
+     "placeholder background: not for publishing"
+    ]
+   },
+   "status": "pending_approval",
+   "publish": null
+  },
+  {
+   "id": "sample-reel-q-raad-28",
+   "created_at": "2026-12-22T14:34:28Z",
+   "kind": "reel",
+   "content_id": "q-raad-28",
+   "content_type": "quran",
+   "themes": [
+    "dhikr",
+    "tranquility",
+    "heart"
+   ],
+   "background_id": "vid-arch-mosque_corridor-001",
+   "file": "almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-q-raad-28/reel.mp4",
+   "url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-q-raad-28/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-q-raad-28/cover.jpg",
+   "caption": "﴿ آيَةٌ وَتَدَبُّرٌ ﴾\n﴿أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ﴾\n\nSurely in the remembrance of Allah do hearts find rest.\n\nسورة الرعد ٢٨\n\n#قرآن #آية #تدبر #quran #quranverses #ذكر #القلب #alif_laam_mim_ra #ذكر_الله #إسلام #islamicreminders",
+   "is_ai_generated": false,
+   "verification": {
+    "status": "auto_verified",
+    "method": "quran_corpus",
+    "reason": null,
+    "match": null,
+    "source_label": "سورة الرعد ٢٨"
+   },
+   "render": {
+    "font_px": 78,
+    "lines": 3,
+    "box": [
+     85,
+     190,
+     995,
+     620
+    ],
+    "text_colour": "ink",
+    "line_boxes": [
+     [
+      149,
+      271,
+      930,
+      392
+     ],
+     [
+      222,
+      446,
+      857,
+      482
+     ],
+     [
+      468,
+      517,
+      611,
+      548
+     ]
+    ],
+    "scrim_alpha": 0.15,
+    "contrast": 4.65,
+    "kind": "reel",
+    "width": 1080,
+    "height": 1920,
+    "seconds": 8,
+    "loop_seconds": 4.0
+   },
+   "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+     "placeholder background: not for publishing"
+    ]
+   },
+   "status": "pending_approval",
+   "publish": null
+  },
+  {
+   "id": "sample-reel-h-hearts-deeds",
+   "created_at": "2026-12-22T14:34:46Z",
+   "kind": "reel",
+   "content_id": "h-hearts-deeds",
+   "content_type": "hadith",
+   "themes": [
+    "heart",
+    "sincerity"
+   ],
+   "background_id": "vid-abst-reflections-002",
+   "file": "almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-h-hearts-deeds/reel.mp4",
+   "url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-h-hearts-deeds/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-h-hearts-deeds/cover.jpg",
+   "caption": "قَالَ رَسُولُ اللَّهِ ﷺ\nإِنَّ اللَّهَ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ\n\nAllah does not look at your forms or your wealth, but He looks at your hearts and your deeds.\n\nرواه مسلم ٢٥٦٤\n\n#حديث #السنة_النبوية #hadith #sunnah #القلب #alif_laam_mim_ra #ذكر_الله #إسلام #islamicreminders",
+   "is_ai_generated": false,
+   "verification": {
+    "status": "auto_verified",
+    "method": "hadith_corpus",
+    "reason": null,
+    "match": {
+     "ratio": 1.0,
+     "dataset_number": 6543,
+     "cited_number_matches": false
+    },
+    "source_label": "رواه مسلم ٢٥٦٤"
+   },
+   "render": {
+    "font_px": 78,
+    "lines": 7,
+    "box": [
+     85,
+     726,
+     995,
+     1570
+    ],
+    "text_colour": "ivory",
+    "line_boxes": [
+     [
+      439,
+      799,
+      640,
+      840
+     ],
+     [
+      306,
+      890,
+      773,
+      1011
+     ],
+     [
+      209,
+      1034,
+      870,
+      1156
+     ],
+     [
+      215,
+      1179,
+      864,
+      1300
+     ],
+     [
+      252,
+      1354,
+      827,
+      1389
+     ],
+     [
+      285,
+      1396,
+      794,
+      1432
+     ],
+     [
+      459,
+      1467,
+      620,
+      1497
+     ]
+    ],
+    "scrim_alpha": 0.3,
+    "contrast": 4.57,
+    "kind": "reel",
+    "width": 1080,
+    "height": 1920,
+    "seconds": 9,
+    "loop_seconds": 4.0
+   },
+   "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+     "placeholder background: not for publishing"
+    ]
+   },
+   "status": "pending_approval",
+   "publish": null
+  },
+  {
+   "id": "sample-reel-d-karb",
+   "created_at": "2026-12-22T14:35:11Z",
+   "kind": "reel",
+   "content_id": "d-karb",
+   "content_type": "dua",
+   "themes": [
+    "distress",
+    "relief",
+    "night"
+   ],
+   "background_id": "vid-natu-ocean-003",
+   "file": "almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-d-karb/reel.mp4",
+   "url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-d-karb/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-d-karb/cover.jpg",
+   "caption": "دُعَاءُ الْكَرْبِ\nلَا إِلَهَ إِلَّا اللَّهُ الْعَظِيمُ الْحَلِيمُ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ السَّمَاوَاتِ وَرَبُّ الْأَرْضِ وَرَبُّ الْعَرْشِ الْكَرِيمِ\n\nNone has the right to be worshipped but Allah, the Mighty, the Forbearing; none but Allah, Lord of the Mighty Throne; none but Allah, Lord of the heavens, Lord of the earth and Lord of the Noble Throne.\n\nالبخاري ٦٣٤٦ · مسلم ٢٧٣٠\n\n#دعاء #ادعية #dua #duaa #الفرج #قيام_الليل #alif_laam_mim_ra #ذكر_الله #إسلام #islamicreminders",
+   "is_ai_generated": false,
+   "verification": {
+    "status": "auto_verified",
+    "method": "hadith_corpus",
+    "reason": null,
+    "match": {
+     "ratio": 1.0,
+     "dataset_number": 6346,
+     "cited_number_matches": true
+    },
+    "source_label": "البخاري ٦٣٤٦ · مسلم ٢٧٣٠"
+   },
+   "render": {
+    "font_px": 66,
+    "lines": 9,
+    "box": [
+     91,
+     443,
+     989,
+     1317
+    ],
+    "text_colour": "ink",
+    "line_boxes": [
+     [
+      481,
+      505,
+      598,
+      539
+     ],
+     [
+      187,
+      581,
+      892,
+      683
+     ],
+     [
+      218,
+      703,
+      861,
+      805
+     ],
+     [
+      194,
+      825,
+      885,
+      928
+     ],
+     [
+      234,
+      947,
+      845,
+      1050
+     ],
+     [
+      233,
+      1095,
+      846,
+      1125
+     ],
+     [
+      189,
+      1131,
+      890,
+      1161
+     ],
+     [
+      205,
+      1167,
+      874,
+      1196
+     ],
+     [
+      412,
+      1227,
+      667,
+      1255
+     ]
+    ],
+    "scrim_alpha": 0.6,
+    "contrast": 4.64,
+    "kind": "reel",
+    "width": 1080,
+    "height": 1920,
+    "seconds": 15,
+    "loop_seconds": 4.0
+   },
+   "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+     "placeholder background: not for publishing"
+    ]
+   },
+   "status": "pending_approval",
+   "publish": null
+  },
+  {
+   "id": "sample-reel-e-subhan-100",
+   "created_at": "2026-12-22T14:35:38Z",
+   "kind": "reel",
+   "content_id": "e-subhan-100",
+   "content_type": "educational",
+   "themes": [
+    "tasbih",
+    "morning",
+    "evening"
+   ],
+   "background_id": "vid-abst-linen-004",
+   "file": "almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-e-subhan-100/reel.mp4",
+   "url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-e-subhan-100/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-e-subhan-100/cover.jpg",
+   "caption": "ذِكْرٌ لَا يَأْتِي أَحَدٌ بِأَفْضَلَ مِنْهُ\nمَنْ قَالَ حِينَ يُصْبِحُ وَحِينَ يُمْسِي: سُبْحَانَ اللَّهِ وَبِحَمْدِهِ مِائَةَ مَرَّةٍ، لَمْ يَأْتِ أَحَدٌ يَوْمَ الْقِيَامَةِ بِأَفْضَلَ مِمَّا جَاءَ بِهِ، إِلَّا أَحَدٌ قَالَ مِثْلَ مَا قَالَ أَوْ زَادَ عَلَيْهِ\n\nWhoever says SubḥānAllāhi wa biḥamdih a hundred times morning and evening, no one will bring anything better on the Day of Resurrection, except one who said the same or more.\n\nرواه مسلم ٢٦٩٢\n\n#فوائد #تعلم_دينك #islamicknowledge #سبحان_الله #أذكار_الصباح #أذكار_المساء #alif_laam_mim_ra #ذكر_الله #إسلام #islamicreminders",
+   "is_ai_generated": false,
+   "verification": {
+    "status": "auto_verified",
+    "method": "hadith_corpus",
+    "reason": null,
+    "match": {
+     "ratio": 1.0,
+     "dataset_number": 6843,
+     "cited_number_matches": false
+    },
+    "source_label": "رواه مسلم ٢٦٩٢"
+   },
+   "render": {
+    "font_px": 66,
+    "lines": 9,
+    "box": [
+     91,
+     443,
+     989,
+     1317
+    ],
+    "text_colour": "ink",
+    "line_boxes": [
+     [
+      412,
+      505,
+      667,
+      539
+     ],
+     [
+      188,
+      581,
+      891,
+      683
+     ],
+     [
+      139,
+      703,
+      940,
+      805
+     ],
+     [
+      166,
+      825,
+      913,
+      928
+     ],
+     [
+      152,
+      947,
+      927,
+      1050
+     ],
+     [
+      251,
+      1095,
+      828,
+      1125
+     ],
+     [
+      235,
+      1131,
+      844,
+      1161
+     ],
+     [
+      248,
+      1167,
+      831,
+      1196
+     ],
+     [
+      464,
+      1227,
+      615,
+      1255
+     ]
+    ],
+    "scrim_alpha": 0.15,
+    "contrast": 4.59,
+    "kind": "reel",
+    "width": 1080,
+    "height": 1920,
+    "seconds": 18,
+    "loop_seconds": 4.0
+   },
+   "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+     "placeholder background: not for publishing"
+    ]
+   },
+   "status": "pending_approval",
+   "publish": null
+  },
+  {
+   "id": "sample-reel-r-rain-mercy",
+   "created_at": "2026-12-22T14:35:52Z",
+   "kind": "reel",
+   "content_id": "r-rain-mercy",
+   "content_type": "reflection",
+   "themes": [
+    "rain",
+    "mercy",
+    "hope"
+   ],
+   "background_id": "vid-natu-rain-005",
+   "file": "almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-r-rain-mercy/reel.mp4",
+   "url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-r-rain-mercy/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-reel-r-rain-mercy/cover.jpg",
+   "caption": "تَأَمُّلٌ\nكَمَا يُحْيِي اللَّهُ الْأَرْضَ بَعْدَ مَوْتِهَا، يُحْيِي الْقُلُوبَ بِذِكْرِهِ\n\nAs Allah revives the earth after its death, He revives hearts through His remembrance.\n\n#تأمل #خواطر #reflection #المطر #رحمة #أمل #alif_laam_mim_ra #ذكر_الله #إسلام #islamicreminders",
+   "is_ai_generated": false,
+   "verification": {
+    "status": "needs_review",
+    "method": null,
+    "reason": "own words: needs owner approval of the wording",
+    "match": null,
+    "source_label": null
+   },
+   "render": {
+    "font_px": 78,
+    "lines": 5,
+    "box": [
+     85,
+     548,
+     995,
+     1212
+    ],
+    "text_colour": "ink",
+    "line_boxes": [
+     [
+      507,
+      621,
+      572,
+      662
+     ],
+     [
+      230,
+      712,
+      849,
+      833
+     ],
+     [
+      224,
+      856,
+      855,
+      978
+     ],
+     [
+      299,
+      1031,
+      780,
+      1067
+     ],
+     [
+      281,
+      1074,
+      798,
+      1109
+     ]
+    ],
+    "scrim_alpha": 0.55,
+    "contrast": 4.61,
+    "kind": "reel",
+    "width": 1080,
+    "height": 1920,
+    "seconds": 8,
+    "loop_seconds": 4.0
+   },
+   "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+     "content not verified: needs_review (own words: needs owner approval of the wording)",
+     "placeholder background: not for publishing"
+    ]
+   },
+   "status": "pending_approval",
+   "publish": null
+  }
+ ]
+}

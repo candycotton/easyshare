@@ -1,0 +1,369 @@
+{
+ "items": [
+  {
+   "id": "20261222-143652-q-sharh-5-6",
+   "created_at": "2026-12-22T14:36:53Z",
+   "kind": "image",
+   "content_id": "q-sharh-5-6",
+   "content_type": "quran",
+   "themes": [
+    "hope",
+    "patience",
+    "ease"
+   ],
+   "background_id": "img-abst-light_rays-001",
+   "file": "almeemra/studio-out/dry-run/20261222-143651/posts/20261222-143652-q-sharh-5-6/post.jpg",
+   "url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143651/posts/20261222-143652-q-sharh-5-6/post.jpg",
+   "cover_url": null,
+   "caption": "﴿ آيَةٌ وَتَدَبُّرٌ ﴾\n﴿فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝٥ إِنَّ مَعَ الْعُسْرِ يُسْرًا ۝٦﴾\n\nSo surely with hardship comes ease. Surely with that hardship comes ease.\n\nسورة الشرح ٥–٦\n\n#قرآن #آية #تدبر #quran #quranverses #أمل #صبر #alif_laam_mim_ra #ذكر_الله #إسلام #islamicreminders",
+   "is_ai_generated": false,
+   "verification": {
+    "status": "auto_verified",
+    "method": "quran_corpus",
+    "reason": null,
+    "match": null,
+    "source_label": "سورة الشرح ٥–٦"
+   },
+   "render": {
+    "font_px": 78,
+    "lines": 5,
+    "box": [
+     75,
+     653,
+     1005,
+     1270
+    ],
+    "text_colour": "ink",
+    "line_boxes": [
+     [
+      217,
+      734,
+      862,
+      855
+     ],
+     [
+      229,
+      878,
+      850,
+      1000
+     ],
+     [
+      333,
+      1053,
+      746,
+      1089
+     ],
+     [
+      320,
+      1096,
+      759,
+      1131
+     ],
+     [
+      456,
+      1166,
+      623,
+      1197
+     ]
+    ],
+    "scrim_alpha": 0.45,
+    "contrast": 4.72,
+    "kind": "image",
+    "width": 1080,
+    "height": 1350
+   },
+   "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+     "placeholder background: not for publishing"
+    ]
+   },
+   "status": "pending_approval",
+   "publish": null
+  },
+  {
+   "id": "20261222-143655-h-dhikr-alive",
+   "created_at": "2026-12-22T14:36:56Z",
+   "kind": "image",
+   "content_id": "h-dhikr-alive",
+   "content_type": "hadith",
+   "themes": [
+    "dhikr",
+    "life",
+    "light"
+   ],
+   "background_id": "img-arch-mosque_corridor-002",
+   "file": "almeemra/studio-out/dry-run/20261222-143651/posts/20261222-143655-h-dhikr-alive/post.jpg",
+   "url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143651/posts/20261222-143655-h-dhikr-alive/post.jpg",
+   "cover_url": null,
+   "caption": "قَالَ رَسُولُ اللَّهِ ﷺ\nمَثَلُ الَّذِي يَذْكُرُ رَبَّهُ وَالَّذِي لَا يَذْكُرُ مَثَلُ الْحَيِّ وَالْمَيِّتِ\n\nThe one who remembers his Lord and the one who does not are like the living and the dead.\n\nرواه البخاري ٦٤٠٧\n\n#حديث #السنة_النبوية #hadith #sunnah #ذكر #alif_laam_mim_ra #ذكر_الله #إسلام #islamicreminders",
+   "is_ai_generated": false,
+   "verification": {
+    "status": "auto_verified",
+    "method": "hadith_corpus",
+    "reason": null,
+    "match": {
+     "ratio": 1.0,
+     "dataset_number": 6407,
+     "cited_number_matches": true
+    },
+    "source_label": "رواه البخاري ٦٤٠٧"
+   },
+   "render": {
+    "font_px": 78,
+    "lines": 6,
+    "box": [
+     75,
+     315,
+     1005,
+     1015
+    ],
+    "text_colour": "ink",
+    "line_boxes": [
+     [
+      439,
+      388,
+      640,
+      429
+     ],
+     [
+      209,
+      479,
+      870,
+      600
+     ],
+     [
+      223,
+      623,
+      856,
+      745
+     ],
+     [
+      277,
+      798,
+      802,
+      834
+     ],
+     [
+      277,
+      841,
+      802,
+      876
+     ],
+     [
+      444,
+      911,
+      635,
+      942
+     ]
+    ],
+    "scrim_alpha": 0.6,
+    "contrast": 4.67,
+    "kind": "image",
+    "width": 1080,
+    "height": 1350
+   },
+   "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+     "placeholder background: not for publishing"
+    ]
+   },
+   "status": "pending_approval",
+   "publish": null
+  },
+  {
+   "id": "20261222-143657-d-huda",
+   "created_at": "2026-12-22T14:36:58Z",
+   "kind": "image",
+   "content_id": "d-huda",
+   "content_type": "dua",
+   "themes": [
+    "guidance",
+    "contentment"
+   ],
+   "background_id": "img-abst-light_rays-003",
+   "file": "almeemra/studio-out/dry-run/20261222-143651/posts/20261222-143657-d-huda/post.jpg",
+   "url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143651/posts/20261222-143657-d-huda/post.jpg",
+   "cover_url": null,
+   "caption": "دُعَاءٌ 🤲\nاللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى، وَالْعَفَافَ وَالْغِنَى\n\nO Allah, I ask You for guidance, piety, chastity and self-sufficiency.\n\nرواه مسلم ٢٧٢١\n\n#دعاء #ادعية #dua #duaa #هداية #alif_laam_mim_ra #ذكر_الله #إسلام #islamicreminders",
+   "is_ai_generated": false,
+   "verification": {
+    "status": "auto_verified",
+    "method": "hadith_corpus",
+    "reason": null,
+    "match": {
+     "ratio": 1.0,
+     "dataset_number": 6904,
+     "cited_number_matches": false
+    },
+    "source_label": "رواه مسلم ٢٧٢١"
+   },
+   "render": {
+    "font_px": 78,
+    "lines": 4,
+    "box": [
+     75,
+     695,
+     1005,
+     1270
+    ],
+    "text_colour": "ink",
+    "line_boxes": [
+     [
+      247,
+      776,
+      832,
+      897
+     ],
+     [
+      240,
+      920,
+      839,
+      1042
+     ],
+     [
+      152,
+      1095,
+      927,
+      1131
+     ],
+     [
+      459,
+      1166,
+      620,
+      1197
+     ]
+    ],
+    "scrim_alpha": 0.45,
+    "contrast": 4.72,
+    "kind": "image",
+    "width": 1080,
+    "height": 1350
+   },
+   "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+     "placeholder background: not for publishing"
+    ]
+   },
+   "status": "pending_approval",
+   "publish": null
+  },
+  {
+   "id": "20261222-143701-e-sayyid-istighfar",
+   "created_at": "2026-12-22T14:37:39Z",
+   "kind": "reel",
+   "content_id": "e-sayyid-istighfar",
+   "content_type": "educational",
+   "themes": [
+    "forgiveness",
+    "morning",
+    "evening"
+   ],
+   "background_id": "vid-natu-water-001",
+   "file": "almeemra/studio-out/dry-run/20261222-143651/posts/20261222-143701-e-sayyid-istighfar/reel.mp4",
+   "url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143651/posts/20261222-143701-e-sayyid-istighfar/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143651/posts/20261222-143701-e-sayyid-istighfar/cover.jpg",
+   "caption": "سَيِّدُ الِاسْتِغْفَارِ\nاللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ\nمَنْ قَالَهَا مِنَ النَّهَارِ مُوقِنًا بِهَا، فَمَاتَ مِنْ يَوْمِهِ قَبْلَ أَنْ يُمْسِيَ، فَهُوَ مِنْ أَهْلِ الْجَنَّةِ\n\nThe master supplication for forgiveness: whoever says it with certainty and dies that day or night is among the people of Paradise.\n\nرواه البخاري ٦٣٠٦\n\n#فوائد #تعلم_دينك #islamicknowledge #استغفار #أذكار_الصباح #أذكار_المساء #alif_laam_mim_ra #ذكر_الله #إسلام #islamicreminders",
+   "is_ai_generated": false,
+   "verification": {
+    "status": "auto_verified",
+    "method": "hadith_corpus",
+    "reason": null,
+    "match": {
+     "ratio": 1.0,
+     "dataset_number": 6306,
+     "cited_number_matches": true
+    },
+    "source_label": "رواه البخاري ٦٣٠٦"
+   },
+   "render": {
+    "font_px": 52,
+    "lines": 9,
+    "box": [
+     97,
+     790,
+     983,
+     1546
+    ],
+    "text_colour": "ivory",
+    "line_boxes": [
+     [
+      473,
+      839,
+      606,
+      871
+     ],
+     [
+      116,
+      905,
+      963,
+      986
+     ],
+     [
+      146,
+      1001,
+      933,
+      1082
+     ],
+     [
+      147,
+      1098,
+      932,
+      1178
+     ],
+     [
+      153,
+      1194,
+      926,
+      1275
+     ],
+     [
+      191,
+      1312,
+      888,
+      1355
+     ],
+     [
+      255,
+      1381,
+      824,
+      1410
+     ],
+     [
+      219,
+      1416,
+      860,
+      1445
+     ],
+     [
+      451,
+      1469,
+      628,
+      1497
+     ]
+    ],
+    "scrim_alpha": 0.4,
+    "contrast": 4.6,
+    "kind": "reel",
+    "width": 1080,
+    "height": 1920,
+    "seconds": 29,
+    "loop_seconds": 4.0
+   },
+   "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+     "placeholder background: not for publishing"
+    ]
+   },
+   "status": "pending_approval",
+   "publish": null
+  }
+ ]
+}

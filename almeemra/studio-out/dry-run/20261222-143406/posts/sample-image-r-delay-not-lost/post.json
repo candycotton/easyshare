@@ -1,0 +1,89 @@
+{
+ "id": "sample-image-r-delay-not-lost",
+ "created_at": "2026-12-22T14:34:13Z",
+ "kind": "image",
+ "content_id": "r-delay-not-lost",
+ "content_type": "reflection",
+ "themes": [
+  "patience",
+  "trust",
+  "hope"
+ ],
+ "background_id": "img-natu-desert-005",
+ "file": "almeemra/studio-out/dry-run/20261222-143406/posts/sample-image-r-delay-not-lost/post.jpg",
+ "url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-image-r-delay-not-lost/post.jpg",
+ "cover_url": null,
+ "caption": "تَأَمُّلٌ\nلَيْسَ كُلُّ مَا تَأَخَّرَ عَنْكَ ضَاعَ؛ فَرُبَّ تَأْخِيرٍ هُوَ عَيْنُ اللُّطْفِ\n﴿وَعَسَىٰ أَنْ تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَكُمْ﴾\n\nNot everything delayed is lost; a delay may be kindness itself.\n\nسورة البقرة ٢١٦\n\n#تأمل #خواطر #reflection #صبر #توكل #أمل #alif_laam_mim_ra #ذكر_الله #إسلام #islamicreminders",
+ "is_ai_generated": false,
+ "verification": {
+  "status": "needs_review",
+  "method": null,
+  "reason": "own words: needs owner approval of the wording",
+  "match": null,
+  "source_label": null
+ },
+ "render": {
+  "font_px": 78,
+  "lines": 6,
+  "box": [
+   75,
+   60,
+   1005,
+   824
+  ],
+  "text_colour": "ink",
+  "line_boxes": [
+   [
+    507,
+    133,
+    572,
+    174
+   ],
+   [
+    158,
+    224,
+    921,
+    345
+   ],
+   [
+    199,
+    368,
+    880,
+    490
+   ],
+   [
+    265,
+    546,
+    814,
+    610
+   ],
+   [
+    185,
+    650,
+    894,
+    686
+   ],
+   [
+    459,
+    721,
+    620,
+    751
+   ]
+  ],
+  "scrim_alpha": 0.25,
+  "contrast": 4.53,
+  "kind": "image",
+  "width": 1080,
+  "height": 1350
+ },
+ "validation": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "content not verified: needs_review (own words: needs owner approval of the wording)",
+   "placeholder background: not for publishing"
+  ]
+ },
+ "status": "pending_approval",
+ "publish": null
+}

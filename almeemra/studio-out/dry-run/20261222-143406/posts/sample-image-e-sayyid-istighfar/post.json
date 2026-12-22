@@ -1,0 +1,110 @@
+{
+ "id": "sample-image-e-sayyid-istighfar",
+ "created_at": "2026-12-22T14:34:12Z",
+ "kind": "image",
+ "content_id": "e-sayyid-istighfar",
+ "content_type": "educational",
+ "themes": [
+  "forgiveness",
+  "morning",
+  "evening"
+ ],
+ "background_id": "img-natu-water-004",
+ "file": "almeemra/studio-out/dry-run/20261222-143406/posts/sample-image-e-sayyid-istighfar/post.jpg",
+ "url": "https://raw.githubusercontent.com/candycotton/easyshare/master/almeemra/studio-out/dry-run/20261222-143406/posts/sample-image-e-sayyid-istighfar/post.jpg",
+ "cover_url": null,
+ "caption": "سَيِّدُ الِاسْتِغْفَارِ\nاللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ\nمَنْ قَالَهَا مِنَ النَّهَارِ مُوقِنًا بِهَا، فَمَاتَ مِنْ يَوْمِهِ قَبْلَ أَنْ يُمْسِيَ، فَهُوَ مِنْ أَهْلِ الْجَنَّةِ\n\nThe master supplication for forgiveness: whoever says it with certainty and dies that day or night is among the people of Paradise.\n\nرواه البخاري ٦٣٠٦\n\n#فوائد #تعلم_دينك #islamicknowledge #استغفار #أذكار_الصباح #أذكار_المساء #alif_laam_mim_ra #ذكر_الله #إسلام #islamicreminders",
+ "is_ai_generated": false,
+ "verification": {
+  "status": "auto_verified",
+  "method": "hadith_corpus",
+  "reason": null,
+  "match": {
+   "ratio": 1.0,
+   "dataset_number": 6306,
+   "cited_number_matches": true
+  },
+  "source_label": "رواه البخاري ٦٣٠٦"
+ },
+ "render": {
+  "font_px": 50,
+  "lines": 9,
+  "box": [
+   88,
+   508,
+   992,
+   1245
+  ],
+  "text_colour": "ivory",
+  "line_boxes": [
+   [
+    473,
+    556,
+    606,
+    588
+   ],
+   [
+    132,
+    621,
+    947,
+    699
+   ],
+   [
+    161,
+    713,
+    918,
+    791
+   ],
+   [
+    162,
+    806,
+    917,
+    884
+   ],
+   [
+    168,
+    898,
+    911,
+    976
+   ],
+   [
+    191,
+    1013,
+    888,
+    1055
+   ],
+   [
+    255,
+    1082,
+    824,
+    1110
+   ],
+   [
+    219,
+    1116,
+    860,
+    1145
+   ],
+   [
+    451,
+    1169,
+    628,
+    1197
+   ]
+  ],
+  "scrim_alpha": 0.4,
+  "contrast": 4.59,
+  "kind": "image",
+  "width": 1080,
+  "height": 1350
+ },
+ "validation": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "placeholder background: not for publishing"
+  ]
+ },
+ "status": "pending_approval",
+ "publish": null
+}
