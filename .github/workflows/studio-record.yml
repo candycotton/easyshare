@@ -1,0 +1,54 @@
+name: studio-record
+
+# Approve/reject a queued post, or record what the publisher did with it.
+on:
+  workflow_dispatch:
+    inputs:
+      post:
+        description: "Post id from almeemra/queue.json"
+        required: true
+      action:
+        description: "approved | rejected | published | failed"
+        type: choice
+        options: [approved, rejected, published, failed]
+      media_id:
+        description: "Instagram media id (published)"
+        default: ""
+      error:
+        description: "Error text (failed)"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: studio
+  cancel-in-progress: false
+
+jobs:
+  record:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: studio
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml requests pillow numpy opencv-python-headless
+      - name: Update queue
+        run: |
+          case "${{ inputs.action }}" in
+            approved|rejected) python -m studio.cli status "${{ inputs.post }}" "${{ inputs.action }}" ;;
+            published|failed)  python -m studio.cli record "${{ inputs.post }}" "${{ inputs.action }}" \
+                                 --media-id "${{ inputs.media_id }}" --error "${{ inputs.error }}" ;;
+          esac
+      - name: Commit
+        working-directory: .
+        run: |
+          git config user.name "almeemra-studio"
+          git config user.email "studio@users.noreply.github.com"
+          git add almeemra/queue.json
+          git diff --cached --quiet || git commit -m "studio: ${{ inputs.post }} → ${{ inputs.action }}"
+          git push

@@ -1,0 +1,89 @@
+# alif.laam.mim.ra studio: all settings in one place.
+# Safe defaults: nothing is generated with paid APIs and nothing is published
+# until you change the switches marked SAFETY.
+
+account:
+  handle: "alif.laam.mim.ra"
+  instagram_id: "17841445716101097"   # used by the publishing task, never another account
+  public_base_url: "https://raw.githubusercontent.com/candycotton/easyshare/master"
+
+# --- SAFETY switches -------------------------------------------------------
+publishing:
+  auto_publish: false        # SAFETY: true = approved queue items may be posted by the publisher task
+  manual_approval: true      # SAFETY: every rendered post waits in queue.json as "pending_approval"
+generation:
+  paid_enabled: false        # SAFETY: false = only the free placeholder provider runs
+  provider: "fal"            # fal | runway | higgsfield | placeholder
+  image_model: "fal-ai/flux-pro/v1.1"
+  video_model: "fal-ai/kling-video/v2.5-turbo/pro/image-to-video"
+  video_clip_seconds: 5      # AI clip length; looped seamlessly to the reel length
+budget:
+  monthly_usd: 15.0          # hard cap; a generation that would exceed it is refused
+  max_per_run_usd: 5.0
+  # price table used for the pre-flight estimate (USD). Update when the provider changes prices.
+  prices:
+    "fal-ai/flux-pro/v1.1": {per_megapixel: 0.04}
+    "fal-ai/flux/dev": {per_megapixel: 0.025}
+    "fal-ai/kling-video/v2.5-turbo/pro/image-to-video": {per_second: 0.07}
+    "runway/gen4_turbo": {per_second: 0.05}
+    "placeholder": {per_image: 0.0, per_second: 0.0}
+
+# --- Schedule & mix --------------------------------------------------------
+schedule:
+  posts_per_day: 1           # new studio posts per day (the existing athkar plan keeps running separately)
+  post_time: "18:30"         # Europe/Berlin, used by the publisher task
+  image_to_video_ratio: "3:1"   # 3 image posts for every reel
+  content_type_weights: {quran: 3, hadith: 3, dua: 3, reflection: 1, educational: 2}
+
+# --- Media library ---------------------------------------------------------
+library:
+  target_images: 50
+  target_videos: 30
+  min_gap_between_reuse: 6   # a background is not reused within this many posts
+  prefer_reuse: true         # reuse a fitting asset before generating a new one
+  allow_people: false        # archival scenes without people/faces when false
+
+background_categories:
+  nature: [water, ocean, rain, desert, olive_trees, mountains, clouds, moonlight]
+  architecture: [riad, arches, mosque_corridor, window_shadows, plaster_wall]
+  abstract: [linen, ink_in_water, reflections, light_rays, floating_dust, texture]
+  archival: [vintage_morocco, historic_architecture, daily_life]
+
+# --- Look ------------------------------------------------------------------
+palette:
+  ivory: "#E7DFCF"
+  sand: "#C5AF90"
+  clay: "#966B4F"
+  olive: "#555D43"
+  indigo: "#293D49"
+  ink: "#222220"
+film_look:
+  grain: 0.045               # 0 = none
+  desaturate: 0.18
+  vignette: 0.22
+typography:
+  arabic_font: "fonts/Amiri-Regular.ttf"
+  arabic_font_bold: "fonts/Amiri-Bold.ttf"
+  latin_font: "fonts/CormorantGaramond-Italic.ttf"
+  arabic_max_px: 78
+  arabic_min_px: 40
+  line_height: 1.85
+  min_contrast: 4.5          # WCAG AA; the scrim is strengthened until this is met
+  show_translation: true
+  image_margin_px: 110
+  reel_safe_area: {top: 260, bottom: 420, side: 120}   # keeps text clear of Instagram's Reel UI
+
+reels:
+  width: 1080
+  height: 1920
+  fps: 30
+  min_seconds: 8
+  max_seconds: 15
+  hard_max_seconds: 30       # only when the text needs more reading time
+  words_per_second: 2.0      # Arabic reading pace for the duration estimate
+  audio: "silence"           # silence | ambient (uses library/audio when present)
+  crossfade_loop_seconds: 1.0
+
+captions:
+  max_hashtags: 18
+  base_hashtags: ["#alif_laam_mim_ra", "#ذكر_الله", "#إسلام", "#islamicreminders"]
